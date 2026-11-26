@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>503 Back shortly | Soil & Sunshine</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Libre+Caslon+Text:wght@400;700&family=Figtree:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0f1712);--ink:light-dark(#16241b,#e9f0ea);--green:light-dark(#1d6b35,#5fbf7a);--deep:light-dark(#14492a,#0b2414);--leaf:light-dark(#eef5ea,#16231a);--line:light-dark(#d9e4d8,#26372b);--hib:#e2462f;--hibdk:#c43822}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;min-height:100vh;display:flex;flex-direction:column;background:var(--bg);color:var(--ink);font:17px/1.6 Figtree,system-ui,sans-serif}
+header{border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;gap:16px;flex-wrap:wrap;padding:10px max(5vw,16px);max-width:1340px;margin:0 auto}
+.logo{display:flex;flex-direction:column;text-decoration:none;color:var(--green);line-height:1}
+.logo b{font:700 24px "Libre Caslon Text",Georgia,serif}.logo span{font-size:13px;color:light-dark(#4d5e52,#a9b8ad);margin-top:4px}
+.btn{display:inline-flex;align-items:center;gap:10px;min-height:48px;padding:0 22px;border-radius:999px;font-weight:700;text-decoration:none;font-size:16px;border:2px solid transparent;white-space:nowrap}
+.btn.hib{background:var(--hib);color:#fff}.btn.hib:hover{background:var(--hibdk)}
+.btn.ghost{border-color:#fff;color:#fff}.btn.ghost:hover{background:rgba(255,255,255,.14)}
+.btn:focus-visible{outline:3px solid var(--hib);outline-offset:3px}
+.nav .btn{margin-left:auto}
+main{flex:1;position:relative;display:grid;align-items:center;color:#fff;isolation:isolate;min-height:520px}
+main img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2}
+main::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,rgba(8,30,16,.82),rgba(8,30,16,.55) 55%,rgba(8,30,16,.25))}
+.in{max-width:1240px;width:100%;margin:0 auto;padding:56px max(5vw,16px)}
+.code{font:700 clamp(72px,14vw,150px)/1 "Libre Caslon Text",serif;color:#fff;opacity:.92;margin:0 0 8px}
+h1{font:700 clamp(30px,4.6vw,50px)/1.08 "Libre Caslon Text",serif;margin:0 0 .4em;max-width:18ch;text-wrap:balance}
+p{max-width:48ch;font-size:19px;margin:0 0 26px;color:#eef6ee}
+.code,h1,p{text-shadow:0 1px 2px rgba(0,0,0,.45),0 2px 18px rgba(0,0,0,.35)}
+.cta{display:flex;flex-wrap:wrap;gap:12px}
+footer{background:var(--deep);color:#cfe0d2;padding:22px max(5vw,16px);font-size:15px;text-align:center}
+footer a{color:#fff}
+svg{width:20px;height:20px;flex:none}
+@media(max-width:480px){.nav .btn{display:none}.cta .btn{flex:1 1 100%;justify-content:center}}
+</style>
+</head>
+<body>
+<header><div class="nav">
+ <a class="logo" href="/"><b>Soil &amp; Sunshine</b><span>Garden Maintenance</span></a>
+ <a class="btn hib" href="tel:0437018134"><svg viewBox="0 0 24 24"><path fill="currentColor" d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1A17 17 0 0 1 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1l-2.3 2.2z"/></svg>0437 018 134</a>
+</div></header>
+<main>
+ <img src="/images/van-on-site.jpg" alt="">
+ <div class="in">
+  <div class="code">503</div>
+  <h1>We’re doing a little maintenance of our own.</h1>
+  <p>The website is briefly offline for updates. Please check back soon, or call us in the meantime.</p>
+  <div class="cta">
+   <a class="btn hib" href="/">Back to home</a>
+   <a class="btn ghost" href="/#services">Our services</a>
+   <a class="btn ghost" href="tel:0437018134">Call 0437 018 134</a>
+  </div>
+ </div>
+</main>
+<footer>© Soil &amp; Sunshine Garden Maintenance · <a href="tel:0437018134">0437 018 134</a> · Burton &amp; Williamstown, SA</footer>
+</body>
+</html>
